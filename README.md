@@ -23,4 +23,4 @@ Then visit <http://localhost:8000>.
 
 ## Publish
 
-GitHub Pages is configured to deploy the repository root from the `main` branch. Every push to `main` publishes the static files.
+GitHub Pages publishes the repository root from the `main` branch. Every push to `main` publishes the static files.

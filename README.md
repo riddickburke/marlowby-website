@@ -1,6 +1,6 @@
 # Marlowby
 
-A responsive, static launch site for Marlowby, a city discovery box subscription concept. The site uses plain HTML, CSS, and JavaScript so it can be hosted directly on GitHub Pages and expanded without a build step.
+A responsive, multi-page launch preview for Marlowby, a city discovery box subscription concept. The site uses plain HTML, CSS, and JavaScript so it can be hosted directly on GitHub Pages and expanded without a build step.
 
 ## Preview locally
 
@@ -14,12 +14,13 @@ Then visit <http://localhost:8000>.
 
 ## Make it your own
 
-- Update city features, maker names, membership details, and copy in `index.html`.
-- Shared colors, type, spacing, responsive layouts, and reusable components live in `styles.css`.
-- Small navigation and form interactions live in `script.js`.
-- City entries are intentionally simple HTML blocks. Duplicate the `.city-feature` structure to add another featured city, or turn it into data-driven content when the site grows.
-- Replace the preview photos with licensed Marlowby photography before launch.
-- The email form is a visual launch preview only. It does not collect or store addresses; connect it to an email platform or serverless form endpoint before launch.
+- Main page content is split into `index.html`, `how-it-works.html`, `cities.html`, individual `city-*.html` pages, `about.html`, `membership.html`, `signup.html`, and `checkout.html`.
+- Add or edit example city and plan content in `site-data.js`. The city and plan cards use this shared data.
+- Shared colors and typography live in `styles.css`; the page layouts live in `pages.css`.
+- `script.js` builds the shared header and footer and handles the navigation and demo interactions.
+- Photo cards use real Unsplash photographs and link to their source pages. Check `site-data.js` and the photo credits shown with each image when changing them.
+- `data/demo-signups.txt` contains fictional `.test` example records only. The signup and checkout forms are demos: they do not send or save any visitor data, and they do not process payment.
+- Before a real launch, connect a secure signup provider and payment processor. Never put visitor details, API keys, or card information in this public repository.
 
 ## Publish
 

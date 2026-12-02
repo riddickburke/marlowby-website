@@ -1,92 +1,38 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#f7f4ec" />
-    <meta name="description" content="A little more local, wherever you live. Discover the makers, flavors, and stories of a new American city each month with Marlowby." />
-    <title>Marlowby — A little more local</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="styles.css" />
-    <script src="script.js" defer></script>
-  </head>
-  <body>
-    <div class="announcement"><span class="announcement-dot"></span> A new city is waiting in your mailbox <a href="#how-it-works">See how it works <span aria-hidden="true">↗</span></a></div>
-    <header class="site-header">
-      <a class="wordmark" href="#top" aria-label="Marlowby home">marlowby<span class="wordmark-period">.</span></a>
-      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
-      <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
-        <a href="#how-it-works">How it works</a>
-        <a href="#cities">Explore cities</a>
-        <a href="#membership">Membership</a>
-      </nav>
-      <a class="header-cta" href="#join">Get early access <span aria-hidden="true">↗</span></a>
-    </header>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f7f4ec" />
+  <meta name="description" content="Meet the small businesses, makers, and neighborhood finds that make every city feel like somewhere special." />
+  <title>Marlowby — Explore your city, one box at a time</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" /><link rel="stylesheet" href="pages.css" />
+  <script src="site-data.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body data-page="home">
+  <div data-site-header></div>
+  <main id="main-content">
+    <section class="home-hero page-wrap">
+      <div class="home-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> A small box with a big sense of place</p>
+        <h1>Explore your city,<br />one box <em>at a time.</em></h1>
+        <p class="hero-lede">Marlowby brings the character of a new American city to your doorstep: independent makers, beloved neighborhood finds, and the stories behind them.</p>
+        <div class="hero-actions"><a class="button button-dark" href="membership.html">Find your box <span aria-hidden="true">→</span></a><a class="text-link" href="how-it-works.html">How it works <span aria-hidden="true">↗</span></a></div>
+        <div class="hero-note"><span class="note-star" aria-hidden="true">✳</span><p>Made for curious people<br />and the places they love.</p></div>
+      </div>
+      <div class="home-photo"><img src="https://images.unsplash.com/photo-1554663002-f77ee32ead62?auto=format&fit=crop&w=1500&q=85" alt="A neighborhood coffee shop in southeast Portland" /><div class="photo-card"><span>THIS MONTH’S MOOD</span><strong>Portland, Oregon</strong><a href="city-portland.html">Step inside <span aria-hidden="true">↗</span></a></div><a class="photo-credit" href="https://unsplash.com/photos/brown-coffee-shop-OYGg9RucQ4w" target="_blank" rel="noreferrer">Photo by Kevin Butz / Unsplash</a></div>
+    </section>
 
-    <main id="top">
-      <section class="hero page-wrap">
-        <div class="hero-copy">
-          <p class="eyebrow"><span class="eyebrow-line"></span> Little places. Big stories.</p>
-          <h1>Explore your city,<br />one box <em>at a time.</em></h1>
-          <p class="hero-lede">A little more local, wherever you live. Each month, we bring you the makers, flavors, and stories of a new American city.</p>
-          <div class="hero-actions">
-            <a class="button button-dark" href="#membership">Find your box <span aria-hidden="true">→</span></a>
-            <a class="text-link" href="#cities">Take a little look <span aria-hidden="true">↓</span></a>
-          </div>
-          <div class="hero-note"><div class="avatar-stack" aria-hidden="true"><span>J</span><span>M</span><span>A</span><span>+</span></div><p>Made with independent<br />shops, not souvenir stores.</p></div>
-        </div>
-        <div class="hero-art" aria-label="A Marlowby city discovery box filled with local goods">
-          <div class="hero-photo photo-main"><img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1100&q=85" alt="Colorful produce at a neighborhood market" /></div>
-          <div class="hero-photo photo-small"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=650&q=85" alt="A freshly poured cup of coffee" /></div>
-          <div class="city-stamp"><span>THIS MONTH</span><strong>Portland,</strong><em>Oregon</em><span class="stamp-arrow" aria-hidden="true">↗</span></div>
-          <div class="hero-caption"><span class="caption-star" aria-hidden="true">✳</span><span>From the hands that make it.</span></div>
-          <div class="art-note">45°31′N<br />122°41′W</div>
-        </div>
-      </section>
+    <section class="intro-band"><div class="page-wrap intro-band-inner"><span class="band-kicker">CITY DISCOVERY, MADE PERSONAL</span><p>Less souvenir shop. <em>More neighborhood friend.</em></p><a href="about.html">Meet Marlowby <span aria-hidden="true">↗</span></a></div></section>
 
-      <div class="ticker" aria-label="One city, many good things"><div class="ticker-track"><span>GOOD THINGS GROW LOCAL</span><b>✳</b><span>MEET THE MAKERS</span><b>✳</b><span>TAKE THE SCENIC ROUTE</span><b>✳</b><span>GOOD THINGS GROW LOCAL</span><b>✳</b><span>MEET THE MAKERS</span><b>✳</b><span>TAKE THE SCENIC ROUTE</span><b>✳</b></div></div>
+    <section class="home-section page-wrap"><div class="section-heading"><div><p class="eyebrow"><span class="eyebrow-line"></span> Your next little adventure</p><h2>Somewhere new,<br /><em>feels like home.</em></h2></div><a class="text-link section-link" href="cities.html">Explore all cities <span aria-hidden="true">→</span></a></div><div id="home-cities" class="city-card-grid" aria-live="polite"></div></section>
 
-      <section class="how section-pad page-wrap" id="how-it-works">
-        <div class="section-heading"><div><p class="eyebrow"><span class="eyebrow-line"></span> The good kind of mail</p><h2>Three little steps.<br /><em>A whole new place.</em></h2></div><p class="section-intro">No itinerary needed. Just open the box and let the city come to you.</p></div>
-        <div class="steps-grid">
-          <article class="step-card"><span class="step-number">01</span><div class="step-icon icon-pin" aria-hidden="true"><svg viewBox="0 0 44 44" fill="none"><path d="M35 18c0 10-13 22-13 22S9 28 9 18a13 13 0 1 1 26 0Z"/><circle cx="22" cy="18" r="4"/></svg></div><h3>Pick your pace</h3><p>Choose monthly or make it a year of discovery. Either way, you’re free to pause or skip anytime.</p></article>
-          <article class="step-card"><span class="step-number">02</span><div class="step-icon icon-box" aria-hidden="true"><svg viewBox="0 0 44 44" fill="none"><path d="m6 15 16-9 16 9v17l-16 8-16-8V15Z"/><path d="m6 15 16 9 16-9M22 24v16M14 10l16 9"/></svg></div><h3>Meet a new city</h3><p>We go behind the storefronts to find the makers and neighborhood favorites worth knowing.</p></article>
-          <article class="step-card"><span class="step-number">03</span><div class="step-icon icon-spark" aria-hidden="true"><svg viewBox="0 0 44 44" fill="none"><path d="M22 4c2.8 10.4 7.6 15.2 18 18-10.4 2.8-15.2 7.6-18 18C19.2 29.6 14.4 24.8 4 22 14.4 19.2 19.2 14.4 22 4Z"/><path d="m35 4 1.8 5.2L42 11l-5.2 1.8L35 18l-1.8-5.2L28 11l5.2-1.8L35 4Z"/></svg></div><h3>Open something local</h3><p>Every box is a small, thoughtful mix of city-made goods, stories, and places to visit next.</p></article>
-        </div>
-      </section>
-
-      <section class="city-section section-pad" id="cities">
-        <div class="page-wrap">
-          <div class="section-heading city-heading"><div><p class="eyebrow"><span class="eyebrow-line"></span> A little window into somewhere</p><h2>Good morning,<br /><em>Charleston.</em></h2></div><div class="city-intro"><p>Every box feels like a friend showing you around. Here’s a peek at the kind of places we love to find.</p><a class="text-link" href="#join">Be here for the next one <span aria-hidden="true">→</span></a></div></div>
-          <div class="city-feature">
-            <div class="city-image"><img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1100&q=85" alt="A beautifully made local burger served with fresh sides" /><span class="image-label">A TASTE OF CHARLESTON <span>32°46′N · 79°56′W</span></span></div>
-            <div class="city-story"><span class="story-index">THE CITY SERIES&nbsp; / &nbsp;NO. 004</span><h3>Salt air,<br /><em>sweet tea.</em></h3><p>Oak-shaded streets, a little Lowcountry magic, and the people keeping Charleston’s creative spirit close to home.</p><div class="maker-list"><div class="maker-row"><span class="maker-symbol">✳</span><div><strong>Marsh & Mallow</strong><small>Small-batch marshmallow maker</small></div><span class="maker-arrow">↗</span></div><div class="maker-row"><span class="maker-symbol">◌</span><div><strong>Sunday Press</strong><small>Prints from the Holy City</small></div><span class="maker-arrow">↗</span></div><div class="maker-row"><span class="maker-symbol">⌁</span><div><strong>Low Tide Provisions</strong><small>Coastal pantry goods</small></div><span class="maker-arrow">↗</span></div></div><a class="button button-outline" href="#membership">See what’s inside <span aria-hidden="true">↗</span></a></div>
-          </div>
-          <div class="city-rail"><span>ON OUR LITTLE MAP NEXT</span><div><span class="rail-city"><i></i> Santa Fe, NM</span><span class="rail-city"><i></i> Detroit, MI</span><span class="rail-city"><i></i> Savannah, GA</span><span class="rail-city"><i></i> Your city?</span></div><a href="#join" aria-label="Join the list">↗</a></div>
-        </div>
-      </section>
-
-      <section class="manifesto section-pad page-wrap">
-        <div class="manifesto-art"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=85" alt="Warm, welcoming neighborhood restaurant" /><span class="hand-note">stay for<br />one more</span></div>
-        <div class="manifesto-copy"><p class="eyebrow"><span class="eyebrow-line"></span> Small businesses, big heart</p><h2>Good things<br />are <em>closer</em><br />than you think.</h2><p>Behind every great city is a whole world of people making it one of a kind. We partner with independent makers and neighborhood shops to bring those stories a little closer.</p><a class="text-link" href="#how-it-works">Get to know us <span aria-hidden="true">→</span></a><span class="manifesto-mark" aria-hidden="true">✳</span></div>
-      </section>
-
-      <section class="membership section-pad" id="membership">
-        <div class="page-wrap">
-          <div class="section-heading membership-heading"><div><p class="eyebrow"><span class="eyebrow-line"></span> Your little ticket to somewhere</p><h2>Make room<br />for <em>somewhere new.</em></h2></div><p class="section-intro">One thoughtful box, a new point of view. Pick the plan that feels like you.</p></div>
-          <div class="plans">
-            <article class="plan-card"><span class="plan-label">THE ONE-OFF</span><h3>Try a city</h3><p class="plan-description">One box, one new place. A lovely little starting point.</p><div class="plan-price"><strong>$42</strong><span>/ box</span></div><ul><li>One city discovery box</li><li>4–6 locally made finds</li><li>Stories & neighborhood guide</li></ul><a class="button button-outline" href="#join">Save me a box <span aria-hidden="true">→</span></a></article>
-            <article class="plan-card plan-featured"><span class="popular-tag">THE BEST LITTLE RITUAL</span><span class="plan-label">THE MONTHLY</span><h3>Keep wandering</h3><p class="plan-description">A fresh city on your doorstep, month after month.</p><div class="plan-price"><strong>$36</strong><span>/ month</span></div><ul><li>One new city every month</li><li>4–6 locally made finds</li><li>Stories & neighborhood guide</li><li>Skip or cancel whenever</li></ul><a class="button button-light" href="#join">Make it monthly <span aria-hidden="true">→</span></a></article>
-            <article class="plan-card"><span class="plan-label">THE YEAR OF SOMEWHERE</span><h3>Gift 12 cities</h3><p class="plan-description">A whole year of good mail for someone you love.</p><div class="plan-price"><strong>$396</strong><span>/ year</span></div><ul><li>12 city discovery boxes</li><li>A welcome note to your person</li><li>Stories & neighborhood guides</li></ul><a class="button button-outline" href="#join">Give a little wonder <span aria-hidden="true">→</span></a></article>
-          </div>
-          <p class="fine-print">Launch preview pricing. Shipping included in the U.S. Membership plans are a concept and will be confirmed before launch.</p>
-        </div>
-      </section>
-
-      <section class="join-section" id="join"><div class="join-inner"><p class="eyebrow"><span class="eyebrow-line"></span> Something good is on its way</p><h2>Be the first to<br /><em>get the good mail.</em></h2><p>We’re packing up our first little adventure. Leave your email and we’ll let you know when Marlowby is ready to wander.</p><form class="signup-form" id="signup-form"><label class="visually-hidden" for="email">Your email address</label><input id="email" name="email" type="email" placeholder="Your email address" autocomplete="email" required /><button type="submit" aria-label="Join the early access list">Count me in <span aria-hidden="true">→</span></button></form><p class="form-note" id="form-note">This launch preview doesn’t store email addresses yet.</p><div class="join-spark" aria-hidden="true">✳</div></div></section>
-    </main>
-    <footer class="site-footer"><div class="footer-top"><a class="wordmark" href="#top">marlowby<span class="wordmark-period">.</span></a><p>Made for the love of a place<br />you haven’t been yet.</p><a class="back-top" href="#top">Back to the top ↑</a></div><div class="footer-bottom"><span>© 2026 MARLOWBY STUDIO</span><span>MADE WITH A LITTLE LOCAL LOVE <b>✳</b></span><a href="mailto:hello@marlowby.com">SAY HELLO ↗</a></div></footer>
-  </body>
+    <section class="home-plan"><div class="page-wrap home-plan-inner"><div><p class="eyebrow"><span class="eyebrow-line"></span> One thoughtful box</p><h2>Good mail.<br /><em>Better stories.</em></h2><p>Find a plan for one good surprise or make a monthly city ritual of it.</p><a class="button button-light" href="membership.html">See membership <span aria-hidden="true">→</span></a></div><div class="home-plan-aside"><span class="aside-mark" aria-hidden="true">✳</span><span>3 ways to wander</span><strong>From $36 / month</strong><small>Example pricing for this preview</small></div></div></section>
+  </main>
+  <div data-site-footer></div>
+</body>
 </html>

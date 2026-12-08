@@ -45,16 +45,47 @@ nav?.querySelectorAll("a").forEach((link) => link.addEventListener("click", () =
 const cities = window.MARLOWBY?.cities || [];
 const plans = window.MARLOWBY?.plans || [];
 const cityCard = (city, index) => `
-  <article class="city-card">
-    <a class="city-card-photo" href="${cityPage(city.slug)}"><img src="${city.image}" alt="${city.alt}" loading="lazy" /><span class="city-card-count">0${index + 1}</span></a>
-    <a class="photo-credit card-photo-credit" href="${city.creditUrl}" target="_blank" rel="noreferrer">${city.credit}</a>
-    <div class="city-card-copy"><p class="card-kicker">${city.theme} <span>·</span> ${city.state}</p><h3><a href="${cityPage(city.slug)}">${city.name}</a></h3><p>${city.description}</p><a class="text-link" href="${cityPage(city.slug)}">Explore the box <span aria-hidden="true">→</span></a></div>
+  <article class="city-card polaroid-card" style="--tilt:${[-2.2,1.6,-1.1,2.1,-1.8,1.3,-2][index % 7]}deg">
+    <button class="polaroid-button" type="button" data-city="${city.slug}" aria-label="Open the ${city.name} photo and description">
+      <span class="polaroid-photo"><img src="${city.image}" alt="${city.alt}" loading="lazy" /><span class="polaroid-number">${String(index + 1).padStart(2,"0")}</span></span>
+      <span class="polaroid-caption"><strong>${city.name}</strong><small>${city.state} · ${city.theme}</small></span>
+    </button>
+    <span class="polaroid-hint">tap to take a closer look <b aria-hidden="true">↗</b></span>
   </article>`;
 
 const homeCities = document.querySelector("#home-cities");
 if (homeCities) homeCities.innerHTML = cities.slice(0, 3).map(cityCard).join("");
 const allCities = document.querySelector("#all-cities");
 if (allCities) allCities.innerHTML = cities.map(cityCard).join("");
+
+const modal = document.createElement("dialog");
+modal.className = "city-modal";
+modal.setAttribute("aria-label", "City photo and description");
+document.body.append(modal);
+document.addEventListener("click", (event) => {
+  const button = event.target.closest(".polaroid-button");
+  if (!button || modal.open) return;
+  const city = cities.find((item) => item.slug === button.dataset.city);
+  if (!city) return;
+  const card = button.closest(".polaroid-card");
+  card?.classList.add("is-opening");
+  window.setTimeout(() => {
+    modal.innerHTML = `
+      <button class="city-modal-close" type="button" aria-label="Close city preview">×</button>
+      <div class="city-modal-photo"><img src="${city.image}" alt="${city.alt}" /></div>
+      <div class="city-modal-copy"><p class="eyebrow"><span class="eyebrow-line"></span> ${city.theme} · ${city.state}</p><h2 id="city-modal-title">${city.name}<em>.</em></h2><p class="modal-issue">${city.issue}</p><p class="modal-description">${city.description}</p>
+      <ul class="modal-finds">${city.finds.map((find) => `<li>${find}</li>`).join("")}</ul>
+      <a class="text-link" href="${cityPage(city.slug)}">Open the full city note <span aria-hidden="true">→</span></a>
+      <a class="modal-credit" href="${city.creditUrl}" target="_blank" rel="noreferrer">${city.credit}</a></div>`;
+    modal.setAttribute("aria-labelledby", "city-modal-title");
+    modal.showModal();
+    modal.querySelector(".city-modal-close")?.focus();
+    card?.classList.remove("is-opening");
+  }, 220);
+});
+modal.addEventListener("click", (event) => {
+  if (event.target === modal || event.target.closest(".city-modal-close")) modal.close();
+});
 
 const planCard = (plan) => `
   <article class="plan-card ${plan.featured ? "plan-featured" : ""}">

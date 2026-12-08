@@ -19,6 +19,7 @@ Then visit <http://localhost:8000>.
 - Shared colors and typography live in `styles.css`; the page layouts live in `pages.css`.
 - `script.js` builds the shared header and footer and handles the navigation and demo interactions.
 - Photo cards use real Unsplash photographs and link to their source pages. Check `site-data.js` and the photo credits shown with each image when changing them.
+- City cards are styled as tilted Polaroids. Selecting one animates it forward and opens a larger photo and city note; each city also has a full detail page.
 - `data/demo-signups.txt` contains fictional `.test` example records only. The signup and checkout forms are demos: they do not send or save any visitor data, and they do not process payment.
 - Before a real launch, connect a secure signup provider and payment processor. Never put visitor details, API keys, or card information in this public repository.
 

@@ -151,3 +151,45 @@
 .city-rail{display:none}
 @media(max-width:960px){.home-hero{width:calc(100% - 56px);gap:28px}.home-photo{height:420px}.city-card-photo{height:230px}.city-index .city-card-photo{height:270px}.story-layout{gap:6%}.story-photo{height:400px}.membership-page .plan-card{padding-inline:22px}.checkout-layout{gap:20px}}
 @media(max-width:700px){.home-hero{width:calc(100% - 40px);grid-template-columns:1fr;gap:25px;padding-top:48px;padding-bottom:40px}.home-copy h1,.page-hero h1,.signup-copy h1{font-size:clamp(40px,10vw,57px)}.home-photo{height:390px}.intro-band-inner{width:calc(100% - 40px);padding-block:20px;min-height:0;display:grid;grid-template-columns:1fr auto;gap:8px 14px}.band-kicker{grid-column:1/-1}.intro-band p{font-size:20px}.intro-band a{font-size:9px}.home-section{padding-block:74px}.home-section .section-heading{display:block}.section-heading .section-link{display:inline-block;margin:19px 0 0}.city-card-grid,.city-index .city-card-grid{grid-template-columns:1fr;gap:31px}.city-card-photo,.city-index .city-card-photo{height:270px}.city-card-copy>p:not(.card-kicker){min-height:0}.home-plan{padding-block:55px}.home-plan-inner{display:grid;grid-template-columns:1fr;gap:32px}.home-plan-aside{min-height:135px}.page-hero{padding-block:62px 35px}.steps-page{padding-bottom:74px}.big-step{grid-template-columns:30px 42px minmax(0,1fr);gap:13px;padding:25px 0}.big-step .step-icon{width:36px;height:36px}.big-step .step-icon svg{width:34px;height:34px}.big-step h2{font-size:22px}.big-step p{font-size:11px}.callout-band{padding:27px 20px;align-items:flex-start;flex-direction:column}.callout-band .button{min-height:42px}.city-detail-hero{height:420px}.city-detail-title{left:22px;bottom:49px}.city-detail-title h1{font-size:54px}.city-note{padding-block:65px;grid-template-columns:1fr;gap:24px}.city-note-aside{flex-direction:row;justify-content:space-between}.city-note h2,.membership-faq h2,.values-section h2,.finds-section h2{font-size:42px}.finds-section,.values-section{padding-block:63px}.finds-grid,.values-grid{grid-template-columns:1fr}.finds-grid article,.values-grid article,.finds-grid article+article,.values-grid article+article{min-height:0;padding:21px 0;border-left:0}.finds-grid article+article,.values-grid article+article{border-top:1px solid #d4d0c5}.finds-grid h3,.values-grid h3{margin:8px 0}.story-layout{grid-template-columns:1fr;gap:32px;padding-block:0 72px}.story-photo{height:340px}.story-copy h2{font-size:42px}.membership-page{padding-bottom:32px}.membership-page .plans{grid-template-columns:1fr}.membership-page .plan-card{min-height:0;padding:29px 24px}.membership-faq{padding-block:60px 75px;grid-template-columns:1fr;gap:23px}.membership-faq h2{font-size:39px}.signup-page{grid-template-columns:1fr;gap:33px;padding-block:62px 65px}.signup-card{padding:27px 23px}.signup-footnote{margin-bottom:42px}.checkout-layout{grid-template-columns:1fr;padding-bottom:55px}.checkout-form{padding:23px 19px;order:2}.order-summary{position:static;order:1}.form-row{gap:9px}.payment-preview{grid-template-columns:34px 1fr}.city-index{padding-bottom:60px}.card-photo-credit{margin-top:7px}.site-footer{padding:27px 20px 0}.footer-links{display:flex;flex-wrap:wrap;gap:13px 22px;padding:18px 0;border-bottom:1px solid #ffffff2c}.footer-links a{font-size:9px;color:#d4ded4}.footer-bottom{min-height:62px;display:grid;grid-template-columns:1fr 1fr;gap:6px;font-size:6px}.footer-bottom span:nth-child(2){justify-self:end;text-align:right}.footer-bottom a{grid-column:1/-1}}
+
+/* A little scrapbook energy for the city index. */
+.polaroid-card{position:relative;z-index:0;align-self:start;transform:rotate(var(--tilt));transition:transform .26s cubic-bezier(.2,.8,.2,1),z-index .2s}
+.polaroid-card:hover,.polaroid-card:focus-within,.polaroid-card.is-opening{z-index:5;transform:translateY(-8px) rotate(0deg)}
+.polaroid-button{display:block;width:100%;padding:11px 11px 15px;border:0;background:#fffdf7;color:var(--ink);text-align:center;cursor:pointer;box-shadow:0 4px 14px #27332a1c,0 1px 2px #27332a12;transition:transform .26s cubic-bezier(.2,.8,.2,1),box-shadow .26s}
+.polaroid-button:hover,.polaroid-button:focus-visible,.polaroid-card.is-opening .polaroid-button{transform:scale(1.045);box-shadow:0 16px 34px #27332a32,0 2px 7px #27332a1a;outline:none}
+.polaroid-button:focus-visible{outline:2px solid var(--coral);outline-offset:4px}
+.polaroid-photo{position:relative;display:block;width:100%;height:255px;overflow:hidden;background:#e6e0d4}
+.polaroid-photo img{filter:saturate(.8);transition:filter .3s,transform .5s}
+.polaroid-button:hover .polaroid-photo img,.polaroid-button:focus-visible .polaroid-photo img{filter:saturate(1);transform:scale(1.025)}
+.polaroid-number{position:absolute;top:10px;left:10px;display:grid;place-items:center;width:27px;height:27px;border-radius:50%;background:#fffdf0e8;color:#405448;font-size:8px;font-weight:700;letter-spacing:.08em}
+.polaroid-caption{display:flex;flex-direction:column;gap:1px;padding-top:12px;min-height:63px}
+.polaroid-caption strong{font:italic 500 24px/1.15 var(--serif);letter-spacing:-.03em}
+.polaroid-caption small{font-size:8px;letter-spacing:.06em;color:#828276}
+.polaroid-hint{display:block;text-align:center;font-size:8px;color:#85877d;margin:12px 0 0;letter-spacing:.02em}
+.polaroid-hint b{margin-left:3px;color:var(--coral);font-size:11px}
+.polaroid-card:nth-child(4n+2){margin-top:23px}
+.polaroid-card:nth-child(4n+3){margin-top:7px}
+.polaroid-card:nth-child(4n){margin-top:28px}
+.city-index .city-card-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:43px 37px;align-items:start}
+.city-modal{position:fixed;inset:0;margin:auto;padding:0;width:min(930px,calc(100vw - 42px));max-width:none;max-height:calc(100vh - 42px);overflow:auto;border:0;background:var(--paper);color:var(--ink);box-shadow:0 28px 100px #0b1911a6}
+.city-modal[open]{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(290px,.95fr);animation:city-modal-open .3s cubic-bezier(.16,.78,.25,1) both}
+.city-modal::backdrop{background:#17231dcc;backdrop-filter:blur(5px);animation:city-backdrop-in .24s ease both}
+@keyframes city-modal-open{from{opacity:0;transform:translateY(32px) scale(.88)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes city-backdrop-in{from{opacity:0}to{opacity:1}}
+.city-modal-close{position:absolute;z-index:2;right:13px;top:13px;width:35px;height:35px;border:0;border-radius:50%;background:#f7f4eced;color:var(--ink);font:300 23px/1 var(--sans);cursor:pointer}
+.city-modal-photo{min-height:480px;background:#d9d4c7}
+.city-modal-photo img{height:100%;min-height:480px;object-fit:cover}
+.city-modal-copy{padding:54px 46px 37px;align-self:center}
+.city-modal-copy .eyebrow{font-size:8px;margin-bottom:17px}
+.city-modal-copy h2{font:500 clamp(42px,5vw,57px)/1 var(--serif);letter-spacing:-.05em;margin:0 0 9px}
+.city-modal-copy h2 em{font-weight:500;color:var(--coral);font-style:italic}
+.modal-issue{font:italic 17px var(--serif);color:var(--green);margin:0 0 19px}
+.modal-description{font-size:11px;line-height:1.85;color:#72766d;margin-bottom:20px}
+.modal-finds{list-style:none;margin:0 0 23px;padding:0;border-top:1px solid var(--line)}
+.modal-finds li{padding:9px 0;border-bottom:1px solid var(--line);font-size:9px;color:#5e675d}
+.modal-finds li::before{content:"✳";margin-right:9px;color:var(--coral)}
+.city-modal-copy>.text-link{font-size:10px}
+.modal-credit{display:block;margin-top:24px;color:#898b81;font-size:8px}
+@media(max-width:960px){.city-index .city-card-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 30px}.polaroid-photo{height:250px}.city-modal-copy{padding:48px 32px 30px}.city-modal-photo,.city-modal-photo img{min-height:420px}}
+@media(max-width:700px){.city-index .city-card-grid,.city-card-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 19px}.polaroid-card:nth-child(n){margin-top:0}.polaroid-card:nth-child(even){margin-top:19px}.polaroid-button{padding:7px 7px 11px}.polaroid-photo{height:clamp(135px,46vw,220px)}.polaroid-caption{padding-top:8px;min-height:52px}.polaroid-caption strong{font-size:19px}.polaroid-caption small{font-size:7px;letter-spacing:.02em}.polaroid-hint{font-size:7px;margin-top:8px}.city-modal{width:calc(100vw - 26px);max-height:calc(100vh - 28px)}.city-modal[open]{display:block}.city-modal-photo,.city-modal-photo img{height:37vh;min-height:220px;max-height:340px}.city-modal-copy{padding:25px 24px 27px}.city-modal-copy h2{font-size:43px}.city-modal-close{right:9px;top:9px}.modal-credit{margin-top:18px}}
+@media(prefers-reduced-motion:reduce){.polaroid-card,.polaroid-button,.polaroid-photo img,.city-modal[open],.city-modal::backdrop{animation:none;transition:none}}

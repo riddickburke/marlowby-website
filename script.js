@@ -4,7 +4,6 @@ const page = document.body.dataset.page || "home";
 const headerSlot = document.querySelector("[data-site-header]");
 if (headerSlot) {
   headerSlot.innerHTML = `
-    <div class="announcement"><span class="announcement-dot"></span> One new city. A whole lot of local. <a href="how-it-works.html">Take a look <span aria-hidden="true">↗</span></a></div>
     <header class="site-header">
       <a class="wordmark" href="index.html" aria-label="Marlowby home">marlowby<span class="wordmark-period">.</span></a>
       <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
@@ -23,7 +22,6 @@ if (footerSlot) {
   footerSlot.innerHTML = `
     <footer class="site-footer">
       <div class="footer-top"><a class="wordmark" href="index.html">marlowby<span class="wordmark-period">.</span></a><p>Made for the love of a place<br />you haven’t been yet.</p><a class="back-top" href="#main-content">Back to the top ↑</a></div>
-      <div class="footer-links"><a href="how-it-works.html">How it works</a><a href="cities.html">Cities</a><a href="membership.html">Membership</a><a href="signup.html">Join the list</a></div>
       <div class="footer-bottom"><span>© 2026 MARLOWBY STUDIO</span><span>MADE WITH A LITTLE LOCAL LOVE <b>✳</b></span><a href="mailto:hello@marlowby.com">SAY HELLO ↗</a></div>
     </footer>`;
 }

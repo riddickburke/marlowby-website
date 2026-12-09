@@ -193,3 +193,30 @@
 @media(max-width:960px){.city-index .city-card-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 30px}.polaroid-photo{height:250px}.city-modal-copy{padding:48px 32px 30px}.city-modal-photo,.city-modal-photo img{min-height:420px}}
 @media(max-width:700px){.city-index .city-card-grid,.city-card-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 19px}.polaroid-card:nth-child(n){margin-top:0}.polaroid-card:nth-child(even){margin-top:19px}.polaroid-button{padding:7px 7px 11px}.polaroid-photo{height:clamp(135px,46vw,220px)}.polaroid-caption{padding-top:8px;min-height:52px}.polaroid-caption strong{font-size:19px}.polaroid-caption small{font-size:7px;letter-spacing:.02em}.polaroid-hint{font-size:7px;margin-top:8px}.city-modal{width:calc(100vw - 26px);max-height:calc(100vh - 28px)}.city-modal[open]{display:block}.city-modal-photo,.city-modal-photo img{height:37vh;min-height:220px;max-height:340px}.city-modal-copy{padding:25px 24px 27px}.city-modal-copy h2{font-size:43px}.city-modal-close{right:9px;top:9px}.modal-credit{margin-top:18px}}
 @media(prefers-reduced-motion:reduce){.polaroid-card,.polaroid-button,.polaroid-photo img,.city-modal[open],.city-modal::backdrop{animation:none;transition:none}}
+@media(prefers-color-scheme:dark){
+html{color-scheme:dark}
+body{background:var(--paper);color:var(--ink)}
+.primary-nav a,.hero-lede,.hero-note p,.art-note,.section-intro,.city-intro p,.step-card p,.city-story>p,.maker-row small,.maker-arrow,.city-rail>span,.rail-city,.manifesto-copy>p:not(.eyebrow),.plan-price span,.plan-card li,.fine-print,.photo-card>span,.form-kicker,.story-index,.card-photo-credit,.card-kicker,.city-card-copy>p:not(.card-kicker),.page-lede,.big-step>span,.big-step p,.preview-caption,.city-note-aside,.city-note p:not(.eyebrow),.finds-grid article>span,.values-grid article>span,.finds-grid p,.values-grid p,.story-copy p:not(.eyebrow),.faq-list details p,.signup-copy>p:not(.eyebrow),.signup-promise p,.form-note,.signup-footnote p,.payment-preview p,.summary-box p,.summary-line,.summary-note,.polaroid-caption small,.polaroid-hint,.modal-description,.modal-finds li,.modal-credit{color:#b0b8ae}
+.text-link{border-color:#59655d}
+.city-feature,.plan-card,.photo-card,.order-summary,.city-modal{background:var(--paper);color:var(--ink)}
+.membership,.finds-section,.values-section,.signup-card,.checkout-form{background:var(--paper-dark)}
+.plan-card{border-color:var(--line)}
+.plan-featured{background:#244437;color:#f4f1e8;border-color:#244437}
+.plan-price,.maker-list,.steps-grid,.big-step,.faq-list details,.finds-grid,.values-grid,.signup-footnote,.checkout-section{border-color:var(--line)}
+.finds-grid article+article,.values-grid article+article{border-color:var(--line)}
+.primary-nav,.menu-toggle{background:var(--paper)}
+.menu-toggle span{background:var(--ink)}
+.intro-band,.callout-band,.button-dark,.signup-form button,.signup-card .button,.checkout-submit{background:#244437}
+.home-photo,.city-card-photo,.polaroid-photo,.city-modal-photo,.city-modal-photo img,.story-photo,.city-detail-hero{background:#303a33}
+.photo-credit{background:#171c19d9;color:#eeeae0}
+.signup-form{background:#242b26}
+.signup-card input,.checkout-form input,.checkout-form select{background:#171c19;color:var(--ink);border-color:#49544c}
+.signup-card label,.checkout-form label{color:#d2d7cf}
+.signup-footnote code{background:#313b34}
+.payment-lock{border-color:#59645b}
+.summary-mark{background:#313b34}
+.polaroid-button{background:#242b26;color:var(--ink);box-shadow:0 4px 14px #0005,0 1px 2px #0004}
+.polaroid-number{background:#171c19e8;color:#eeeae0}
+.city-modal-close{background:#242b26;color:var(--ink)}
+.checkout-confirmation{background:#263b2d;color:#c5e1c8}
+}
